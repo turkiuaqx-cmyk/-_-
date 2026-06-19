@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع شباب النسيم الرسمي</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f0f2f5; color: #333; padding-bottom: 60px; }
+        header { background: linear-gradient(135deg, #1e3c72, #2a5298); color: white; text-align: center; padding: 25px 20px; }
+        nav { background-color: #fff; display: flex; justify-content: space-around; padding: 12px 5px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        nav a { color: #2a5298; text-decoration: none; font-weight: bold; font-size: 15px; padding: 6px 12px; border-radius: 20px; }
+        nav a:hover { background-color: #2a5298; color: white; }
+        .container { max-width: 600px; margin: 20px auto; padding: 0 15px; }
+        .card { background: white; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .card h2 { color: #1e3c72; font-size: 18px; margin-bottom: 12px; border-bottom: 2px solid #f0f2f5; padding-bottom: 8px; }
+        .event-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed #eee; }
+        .status-badge { background-color: #28a745; color: white; padding: 3px 10px; border-radius: 15px; font-size: 12px; }
+        .chat-box { background: #e5ddd5; border-radius: 8px; height: 18px0px; padding: 10px; overflow-y: auto; margin-bottom: 10px; }
+        .msg { background: white; padding: 8px 12px; border-radius: 8px; margin-bottom: 8px; width: fit-content; font-size: 14px; }
+        .msg-input { display: flex; gap: 8px; }
+        .msg-input input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 8px; }
+        .msg-input button { background-color: #28a745; color: white; border: none; padding: 0 15px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>موقع شباب النسيم الرسمي 🦅</h1>
+        <p>المجلس الرقمي للعيال والفعاليات</p>
+    </header>
+
+    <nav>
+        <a href="#home">المجلس</a>
+        <a href="#events">الطلعات</a>
+        <a href="#chat">السوالف</a>
+    </nav>
+
+    <div class="container">
+        <div id="home" class="card">
+            <h2>📢 إعلان هام للعيال</h2>
+            <p>يا عيال تم إطلاق الموقع الجديد! هنا بنرتب كل طلعاتنا وفعالياتنا الجاية خلوكم قريبين.</p>
+        </div>
+
+        <div id="events" class="card">
+            <h2>📅 الطلعات الجاية</h2>
+            <div class="event-item">
+                <div><strong>طلعة الاستراحة الأسبوعية</strong><div style="font-size:12px; color:#777;">الجمعة بعد العصر</div></div>
+                <span class="status-badge">مؤكدة عشاء</span>
+            </div>
+        </div>
+
+        <div id="chat" class="card">
+            <h2>💬 سوالف المجلس</h2>
+            <div class="chat-box">
+                <div class="msg">يا عيال من بيجيب السوني الجمعة؟</div>
+                <div class="msg" style="margin-right:0; margin-left:auto; background:#dcf8c6;">خلوها علي أنا بجيبه</div>
+            </div>
+            <div class="msg-input">
+                <input type="text" placeholder="اكتب هنا...">
+                <button>إرسال</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
